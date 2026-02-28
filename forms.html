@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Calculator App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<div class="container">
+    
+    <div class="Hospital">
+        <h2>🏥 BMI Calculator</h2>
+
+        <form id="bmiForm">
+
+            <label for="fname">Name</label>
+            <input 
+                type="text" 
+                id="fname" 
+                name="fname" 
+                placeholder="Enter your name" 
+                required>
+
+            <label for="height">Height (cm)</label>
+            <input 
+                type="number" 
+                id="height" 
+                name="height" 
+                placeholder="Enter your height in cm" 
+                min="1"
+                required>
+
+            <label for="weight">Weight (kg)</label>
+            <input 
+                type="number" 
+                id="weight" 
+                name="weight" 
+                placeholder="Enter your weight" 
+                min="1"
+                required>
+
+            <div class="button-group">
+                <button id="cal" type="submit">Calculate</button>
+                <button id="reset" type="button">Reset</button>
+            </div>
+
+        </form>
+
+        <p id="result"></p>
+
+    </div>
+
+    <img src="hospitalImg.jpg" alt="Hospital Image">
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

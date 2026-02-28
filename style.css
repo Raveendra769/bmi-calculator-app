@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 20px;
+}
+
+.Hospital {
+    background: white;
+    width: 380px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.Hospital h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.Hospital label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.Hospital input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.Hospital input:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+button {
+    width: 48%;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+#cal {
+    background-color: #2ecc71;
+    color: white;
+}
+
+#cal:hover {
+    background-color: #27ae60;
+}
+
+#reset {
+    background-color: #e74c3c;
+    color: white;
+}
+
+#reset:hover {
+    background-color: #c0392b;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+    white-space: pre-line;
+    text-align: center;
+    min-height: 40px;
+}
+
+img {
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    img {
+        width: 90%;
+    }
+}
